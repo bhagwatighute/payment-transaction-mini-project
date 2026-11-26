@@ -1,0 +1,9 @@
+Metric,Value
+Original Raw Rows,1000.0
+Processed Rows,1000.0
+Quarantine Rows,80.0
+Rows Not Quarantined,920.0
+Missing Values,939.0
+Duplicate Transaction ID Occurrences,15.0
+Quarantine Percentage,8.0
+Missing Quarantine Reasons,0.0

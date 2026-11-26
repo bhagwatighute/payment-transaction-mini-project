@@ -1,0 +1,21 @@
+KPI,Value,Unit_or_Segment
+Total transaction count,920,Approved cleaned records
+Unique transaction ID count,920,IDs
+Successful transaction count,743,Transactions
+Failed transaction count,97,Transactions
+Pending transaction count,36,Transactions
+Reversed transaction count,27,Transactions
+Timeout transaction count,17,Transactions
+Success rate,88.45,%; denominator: 840 eligible transactions
+Failure rate,11.55,%; denominator: 840 eligible transactions
+Average transaction amount,AED 2660.45; EUR 2766.40; GBP 1439.83; INR 2339.53; USD 1750.25,By currency
+Median transaction amount,AED 547.48; EUR 914.09; GBP 817.74; INR 1209.40; USD 1031.20,By currency
+Total transaction fees,AED 178.08; EUR 360.69; GBP 87.39; INR 8514.59; USD 340.35,By currency
+Average transaction fee,AED 8.90; EUR 12.44; GBP 4.60; INR 10.45; USD 9.20,By currency
+International transaction percentage,13.04,%
+Transactions per customer,1.59,Average
+Failure rate by payment method,MISSING 20.00% (n=5); WALLET 14.81% (n=54); IMPS 14.29% (n=56); RTGS 13.33% (n=15); UPI 12.36% (n=356); CREDIT CARD 12.22% (n=90); DEBIT CARD 9.27% (n=151); NET BANKING 8.33% (n=72); NEFT 7.32% (n=41),SUCCESS and FAILED only
+Failure rate by gateway,MISSING 40.00% (n=5); GATEWAY-D 17.65% (n=136); GATEWAY-E 16.67% (n=90); GATEWAY-A 10.00% (n=240); GATEWAY-C 8.88% (n=169); GATEWAY-B 8.50% (n=200),SUCCESS and FAILED only
+Failure rate by channel,QR 16.49% (n=97); POS 12.60% (n=127); API 12.22% (n=90); Mobile App 11.41% (n=333); Branch 9.62% (n=52); Web 7.80% (n=141),SUCCESS and FAILED only
+High-risk merchant transaction share,28.59,%; risk score >= 70
+Data quality issue rate,14.1,%; raw dataset: 141 / 1000 records

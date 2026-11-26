@@ -1,0 +1,5 @@
+operation,columns,items_processed,items_changed,notes
+Text trimming and blank handling,"transaction_id, customer_id, merchant_id, transaction_type, channel, merchant_category, city, country, gateway, device_type, failure_reason, ip_address",12000,0,Removed surrounding spaces and converted empty strings to missing values.
+Uppercase standardization,"transaction_status, currency, payment_method",2994,0,Converted selected text values to uppercase.
+Timestamp conversion,transaction_timestamp,985,985,Unparseable values converted to missing: 0.
+Numeric conversion,"amount, customer_age, account_age_days, transaction_fee, device_trust_score, previous_24h_txn_count, chargeback_history_count, merchant_risk_score",7971,0,Numeric conversion failures: 0.

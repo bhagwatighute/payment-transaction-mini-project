@@ -1,0 +1,21 @@
+KPI_Number,KPI_Name,Formula_or_Definition,Eligible_Population,Denominator,Assumptions_and_Limitations
+1,Total transaction count,Count all transaction records,All dataset records,Not applicable - count KPI,Dataset contains 1000 records
+2,Unique transaction ID count,Count distinct transaction IDs,All dataset records,Not applicable - count KPI,Repeated transaction IDs require investigation
+3,Successful transaction count,Count records with SUCCESS status,All dataset records,Not applicable - count KPI,Statuses are standardized before counting
+4,Failed transaction count,Count records with FAILED status,All dataset records,Not applicable - count KPI,Statuses are standardized before counting
+5,Pending transaction count,Count records with PENDING status,All dataset records,Not applicable - count KPI,Statuses are standardized before counting
+6,Reversed transaction count,Count records with REVERSED status,All dataset records,Not applicable - count KPI,Statuses are standardized before counting
+7,Timeout transaction count,Count records with TIMEOUT status,All dataset records,Not applicable - count KPI,Statuses are standardized before counting
+8,Success rate,Successful eligible transactions / all eligible transactions * 100,SUCCESS and FAILED transactions,916 eligible transactions,PENDING REVERSED and TIMEOUT are excluded
+9,Failure rate,Failed eligible transactions / all eligible transactions * 100,SUCCESS and FAILED transactions,916 eligible transactions,PENDING REVERSED and TIMEOUT are excluded
+10,Average transaction amount,Mean transaction amount calculated separately by currency,Records with valid amounts grouped by currency,Valid non-missing amounts within each currency,Do not combine different currencies without reliable conversion
+11,Median transaction amount,Median transaction amount calculated separately by currency,Records with valid amounts grouped by currency,Valid non-missing amounts within each currency,Do not combine different currencies without reliable conversion
+12,Total transaction fees,Sum transaction fees calculated separately by currency,Records with valid fees grouped by currency,Not applicable - sum KPI,Report each currency separately
+13,Average transaction fee,Mean transaction fee calculated separately by currency,Records with valid fees grouped by currency,Valid non-missing fees within each currency,Report each currency separately
+14,International transaction percentage,International transactions / records with available international flag * 100,Records with non-missing international flag,1000 records with available flag,Country and international flag consistency requires review
+15,Transactions per customer,Average transaction count per customer,Records with available customer ID,604 unique customers,993 transactions with available customer IDs are included
+16,Failure rate by payment method,Failed eligible transactions within method / all eligible transactions within method * 100,SUCCESS and FAILED transactions grouped by payment method,Eligible transactions within each payment method,Missing payment method values should be reviewed
+17,Failure rate by gateway,Failed eligible transactions within gateway / all eligible transactions within gateway * 100,SUCCESS and FAILED transactions grouped by gateway,Eligible transactions within each gateway,Small groups and missing gateway values require caution
+18,Failure rate by channel,Failed eligible transactions within channel / all eligible transactions within channel * 100,SUCCESS and FAILED transactions grouped by channel,Eligible transactions within each channel,Compare rates with transaction volumes
+19,High-risk merchant transaction share,Transactions with merchant risk score >= 70 / records with available merchant risk score * 100,Records with available merchant risk score,1000 records with available risk score,Score threshold >= 70 is an analysis assumption and does not confirm fraud
+20,Data quality issue rate,Records with at least one defined data quality issue / records assessed * 100,All records assessed,1000 records,Issue checks may overlap and India is assumed to be domestic for country flag validation

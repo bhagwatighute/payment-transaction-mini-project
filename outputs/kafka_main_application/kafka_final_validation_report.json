@@ -1,0 +1,40 @@
+{
+    "project_name": "Payment Transaction Kafka Streaming and Analytics",
+    "run_id": "20261124-110241-1376",
+    "kafka_topic": "payment-transactions-main-20261124-110241-1376",
+    "total_transactions": 920,
+    "producer_delivered": 920,
+    "producer_failed": 0,
+    "consumer_processed": 920,
+    "consumer_valid": 920,
+    "consumer_invalid": 0,
+    "matched_transaction_ids": 920,
+    "missing_from_kafka": 0,
+    "extra_in_kafka": 0,
+    "field_mismatches": 0,
+    "risk_summary": {
+        "High": 152,
+        "Review": 385,
+        "Normal": 375,
+        "Data Incomplete": 8
+    },
+    "flagged_transactions": 541,
+    "incomplete_risk_records": 8,
+    "validation_checks": {
+        "Producer Delivered All Messages": true,
+        "No Producer Delivery Failures": true,
+        "No Pending Producer Messages": true,
+        "Consumer Processed All Messages": true,
+        "Consumer Received All Valid Transactions": true,
+        "No Invalid Consumer Messages": true,
+        "All Transaction IDs Matched": true,
+        "No Duplicate Transaction IDs": true,
+        "No Missing Transaction IDs": true,
+        "All Compared Transaction Fields Match": true,
+        "All Risk Records Classified": true,
+        "Incomplete Risk Records Identified": true,
+        "All Required Output Files Available": true
+    },
+    "missing_output_files": [],
+    "final_status": "PASSED"
+}

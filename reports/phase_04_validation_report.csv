@@ -1,0 +1,18 @@
+validation_check,affected_records,result,note
+Duplicate Transaction IDs,0,PASS,Repeated transaction IDs require investigation.
+Invalid Timestamps,0,PASS,Invalid date values require review.
+Missing Timestamps,0,PASS,Missing transaction dates affect time-based analysis.
+Invalid Transaction Status,0,PASS,Check unsupported or missing transaction statuses.
+Unsupported Payment Methods,0,PASS,Review unsupported payment methods.
+Unsupported Currencies,0,PASS,Review unsupported or missing currencies.
+Missing or Invalid Amounts,9,REVIEW,Transaction amounts require verification.
+Non-positive Amounts for Review,4,REVIEW,Review negative or zero amounts using transaction type.
+Negative Transaction Fees,0,PASS,Negative fees require investigation.
+Device Trust Score Range,0,PASS,Expected device trust score range is 0 to 1.
+Merchant Risk Score Range,0,PASS,Expected merchant risk score range is 0 to 100.
+Unreasonable Customer Age,0,PASS,Review customer ages outside 0 to 100.
+Negative Account Age,0,PASS,Account age cannot be negative.
+Negative previous_24h_txn_count,4,REVIEW,Transaction counts cannot be negative.
+Negative chargeback_history_count,0,PASS,Transaction counts cannot be negative.
+Malformed IP Addresses,0,PASS,Review incorrectly formatted IP addresses.
+Status and Failure Reason Mismatch,24,REVIEW,Investigate inconsistent transaction statuses and reasons.

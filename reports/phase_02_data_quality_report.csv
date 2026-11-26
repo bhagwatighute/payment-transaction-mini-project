@@ -1,0 +1,14 @@
+Issue,Finding
+Missing Values,Multiple columns
+Excat Duplicate,8
+Duplicate IDs,15
+Invalid Timestamps,7
+Negative Amounts,5
+Zero Amounts,4
+Unusual Ages,5
+Invalid Trust Scorce,5
+Invalid Risk Score,5
+Negative Fees,5
+Negative Transaction Counts,6
+Status Inconsistencies,805 success with reason; 12 failed without reason
+Country-Flag Mismatches,217

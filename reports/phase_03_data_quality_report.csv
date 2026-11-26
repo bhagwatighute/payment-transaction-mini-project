@@ -1,0 +1,11 @@
+Metric,Value
+Original Raw Rows,1000.0
+Intermediate Processed Rows,1000.0
+Final Cleaned Rows,920.0
+Quarantine Rows,80.0
+Total Accounted Records,1000.0
+Missing Values in Final Cleaned Data,838.0
+Duplicate Transaction ID Occurrences in Cleaned Data,0.0
+Quarantine Percentage,8.0
+Missing Quarantine Reasons,0.0
+Missing Source Transaction IDs,0.0

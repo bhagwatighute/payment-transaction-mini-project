@@ -1,0 +1,6 @@
+transaction_status,transaction_count
+SUCCESS,743
+FAILED,97
+PENDING,36
+REVERSED,27
+TIMEOUT,17

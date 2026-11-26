@@ -1,0 +1,9 @@
+{
+    "total_transactions": 920,
+    "valid_transactions": 920,
+    "flagged_transactions": 541,
+    "high_risk_transactions": 153,
+    "review_transactions": 388,
+    "normal_transactions": 379,
+    "output_directory": "c:\\Users\\ganes\\OneDrive\\Desktop\\dextop folder\\payment-transaction-mini-project\\outputs\\kafka_streaming"
+}

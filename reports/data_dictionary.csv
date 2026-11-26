@@ -1,0 +1,26 @@
+Column_Name,Data_Type,Purpose
+transaction_id,str,Unique transaction identifier
+customer_id,str,Customer identifier
+merchant_id,str,Merchant identifier
+transaction_timestamp,str,Date and time of transaction
+amount,float64,Transaction amount
+currency,str,Transaction currency
+payment_method,str,Payment method used
+transaction_status,str,Transaction outcome status
+transaction_type,str,Type of transaction
+channel,str,Transaction channel
+merchant_category,str,Merchant business category
+city,str,Transaction city
+country,str,Transaction country
+gateway,str,Payment gateway used
+device_type,str,Device used for transaction
+failure_reason,str,Reason for transaction failure
+is_international,bool,Indicates an international transaction
+ip_address,str,Transaction IP address
+customer_age,float64,Customer age
+account_age_days,int64,Age of customer account in days
+transaction_fee,float64,Fee charged for transaction
+device_trust_score,float64,Device trust score
+previous_24h_txn_count,int64,Number of transactions in previous 24 hours
+chargeback_history_count,int64,Customer chargeback history count
+merchant_risk_score,float64,Merchant risk score
